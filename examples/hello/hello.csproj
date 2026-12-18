@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Target whichever SDK builds it, so the example works with dotnet-aot-cross-8 ... -11. -->
+    <TargetFramework>net$([System.Version]::Parse($(NETCoreSdkVersion.Split(`-`)[0])).Major).0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>
